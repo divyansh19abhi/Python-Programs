@@ -1,0 +1,5 @@
+Hello, this is Python file handling.
+This is the second line.
+Python is easy to learn.
+We are learning file operations.
+This is the fifth line.
